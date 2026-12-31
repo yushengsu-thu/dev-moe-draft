@@ -16,7 +16,7 @@ pydantic
 pyyaml
 requests
 safetensors
-sglang[all]==0.5.18
+sglang[all]==1.0.0
 openai-harmony
 tensorboard
 typing-extensions
